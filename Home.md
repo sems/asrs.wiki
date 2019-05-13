@@ -89,17 +89,10 @@ public class Main {
 
 ## Generate PDF from specific order.
 
+This will save the pdf in the projectroot directory.
+
 ```java
 // Init dataserver
 DataServer dataServer = new DataServer();
-
-// getOrders will return an Arraylist<> of order(s)
-Order order = dataServer.getOrder(113);
-
-pdf pdf = new pdf(order);
-try {
-    pdf.generate();
-} catch (FileNotFoundException | DocumentException e) {
-    e.printStackTrace();
-}
+dataServer.getOrder(113).savePdf();
 ```
