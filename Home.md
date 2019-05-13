@@ -98,8 +98,8 @@ Order order = dataServer.getOrder(113);
 
 pdf pdf = new pdf(order);
 try {
-  pdf.generate();
+    pdf.generate();
 } catch (FileNotFoundException | DocumentException e) {
-  e.printStackTrace();
+    e.printStackTrace();
 }
 ```
