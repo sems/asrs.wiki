@@ -90,16 +90,16 @@ public class Main {
 ## Generate PDF from specific order.
 
 ```java
-        // Init dataserver
-        DataServer dataServer = new DataServer();
+// Init dataserver
+DataServer dataServer = new DataServer();
 
-        // getOrders will return an Arraylist<> of order(s)
-        Order order = dataServer.getOrder(113);
+// getOrders will return an Arraylist<> of order(s)
+Order order = dataServer.getOrder(113);
 
-        pdf pdf = new pdf(order);
-        try {
-            pdf.generate();
-        } catch (FileNotFoundException | DocumentException e) {
-            e.printStackTrace();
-        }
+pdf pdf = new pdf(order);
+try {
+  pdf.generate();
+} catch (FileNotFoundException | DocumentException e) {
+  e.printStackTrace();
+}
 ```
